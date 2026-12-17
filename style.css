@@ -41,3 +41,17 @@ h1 em{margin-top:-.045em;line-height:.89}
 /* Irregular, partially lifted paper fragment; avoid a solid geometric patch. */
 .paper-fragment{opacity:.24;clip-path:polygon(0 53%,9% 47%,17% 23%,24% 29%,32% 13%,37% 7%,46% 17%,53% 15%,58% 22%,67% 13%,74% 26%,78% 23%,86% 44%,91% 61%,100% 100%,0 100%)}
 @media (max-width:760px){.sculpture{top:41.5%;height:39%}.panel-link{bottom:10.4%}}
+
+/* v1.1 — mobile art direction: a cropped sculptural field, not a contained illustration. */
+@media (max-width:760px){
+ .sculpture{left:-29%;top:29%;width:180%;height:auto;transform:none;}
+ .sculpture img{width:100%;height:auto;object-fit:cover;}
+ .blue-band{z-index:4;}
+ .guides{z-index:4;}
+}
+@media (max-width:760px){
+ .sculpture{height:71%;overflow:hidden;mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 99%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 99%);}
+ .poster-note{background:var(--paper) url(paper.webp) center/500px auto;padding:7px 8px;right:3%;bottom:1.6%;width:65%;}
+}
+@media (min-width:600px) and (max-width:760px){.sculpture{left:-18%;width:143%;top:27%;height:73%;}}
+@media (max-width:760px){.promise{top:max(39%,calc(23.5% + 33vw + 6px));}}
